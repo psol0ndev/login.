@@ -1,0 +1,94 @@
+body{
+    width: 100%;
+   min-height:100%;
+   margin: 0%;
+   padding: 0;
+   background: #f2f1f1;
+   
+}
+#camponome{
+
+font-size: 20px;
+border-top: none;
+   border-left: none;
+   border-right: none;
+    
+
+} 
+.nome{
+    font-size: 25px;
+    
+}
+.img{width: 340px; 
+    height: auto;
+position:relative;
+left: 500px;
+}
+form{
+    position: absolute;
+    top: 250px;
+    left: 550px;
+    background: rgb(255, 255, 255);
+    border-radius:10px ;
+    padding: 50px;
+}
+header{
+        background: #C4170C;
+}
+.link{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    left: 200px;
+    top: 180px;
+    font-size:25px ;
+    width: 150px;
+  height: 30px;
+  border: 2px solid brown;
+  text-align: center;
+  
+
+}
+.link2{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    left: 1050px;
+    top: 180px;
+    font-size:25px ;
+    width: 150px;
+  height: 30px;
+  border: 2px solid brown;
+  text-align: center;
+  
+
+}
+#camposenha{
+    font-size: 20px;
+    
+   border-top: none;
+   border-left: none;
+   border-right: none;
+    
+}
+.senha{
+    font-size:25px
+}
+#campoenviar{
+     font-size: 30px;
+    border-radius:20px ;
+    width: 300px;
+    position: absolute;
+    left: 24px;
+    color: rgb(255, 229, 229);
+    background-color: brown;
+    border: none;
+    
+    
+
+}
+footer{
+    position: relative;
+    top: 570px;
+}
+
